@@ -23,7 +23,7 @@ spec:
         - name: docker-secret
       containers:
         - name: vllm-openai
-          image: ghcr.io/syv-ai/hyperqwen:latest@sha256:68557954f5700e3bbdab37e0e310b83adc42e2cd20ddcd71e46b5690ca92f71e
+          image: ghcr.io/syv-ai/hyperqwen:latest@sha256:d9702bd2cd42bb2dae3002a4f434f4306f1d7687c199ed738265879cebe1599f
           imagePullPolicy: IfNotPresent
           args: ["batch"]
           ports:
