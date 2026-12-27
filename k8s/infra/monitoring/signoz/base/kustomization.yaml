@@ -19,7 +19,7 @@ helmCharts:
     repo: https://charts.signoz.io
     includeCRDs: true
     namespace: signoz
-    version: 0.17.1
+    version: 0.18.0
     releaseName: k8s-infra
     valuesFile: ./k8s-infra-values.yaml
 
